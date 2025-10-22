@@ -61,13 +61,15 @@ defmodule QRCode.MixProject do
 
   defp package do
     [
+      organization: "blake_elearning",
       maintainers: [
         "Jindrich K. Smitka <smitka.j@gmail.com>",
-        "Ondrej Tucek <ondrej.tucek@gmail.com>"
+        "Ondrej Tucek <ondrej.tucek@gmail.com>",
+        "Martin Feckie <martin.feckie@3plearning.com>"
       ],
       licenses: ["BSD-4-Clause"],
       links: %{
-        "GitHub" => "https://github.com/iodevs/qr_code"
+        "GitHub" => "https://github.com/blake-education/qr_code/tree/make-styling-easier"
       }
     ]
   end
